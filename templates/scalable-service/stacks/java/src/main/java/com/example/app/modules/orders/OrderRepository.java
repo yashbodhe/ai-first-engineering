@@ -1,0 +1,9 @@
+package com.example.app.modules.orders;
+
+import java.util.Optional;
+
+public interface OrderRepository {
+    void save(Order order);
+
+    Optional<Order> get(String orderId);
+}

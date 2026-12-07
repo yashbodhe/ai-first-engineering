@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>App</AssemblyName>
+    <RootNamespace>App</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Modules/Catalog/Catalog.csproj" />
+    <ProjectReference Include="../Modules/Orders/Orders.csproj" />
+  </ItemGroup>
+</Project>

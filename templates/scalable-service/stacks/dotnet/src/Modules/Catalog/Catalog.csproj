@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>App.Modules.Catalog</AssemblyName>
+    <RootNamespace>App.Modules.Catalog</RootNamespace>
+  </PropertyGroup>
+</Project>

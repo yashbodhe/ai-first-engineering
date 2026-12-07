@@ -1,0 +1,33 @@
+# Renamed to .gitignore by scripts/new_project.sh.
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.mutmut-cache
+
+# Node / TypeScript
+node_modules/
+dist/
+coverage/
+
+# .NET
+bin/
+obj/
+*.user
+TestResults/
+
+# Java
+target/
+*.class

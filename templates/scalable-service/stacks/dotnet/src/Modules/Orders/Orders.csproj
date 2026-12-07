@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>App.Modules.Orders</AssemblyName>
+    <RootNamespace>App.Modules.Orders</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Allowed dependency: Orders -> Catalog (public API only; enforced by `internal`). -->
+    <ProjectReference Include="../Catalog/Catalog.csproj" />
+  </ItemGroup>
+</Project>
